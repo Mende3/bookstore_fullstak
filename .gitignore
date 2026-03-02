@@ -1,0 +1,11 @@
+
+#./.env.example
+
+
+/auth-service/node_modules/
+/book-service/node_modules/
+/order-service/node_modules/
+
+/auth-service/.env
+/book-service/.env
+/order-service/.env
